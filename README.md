@@ -26,7 +26,7 @@ pip install -r requirements.txt
 
 python3 td_agent.py
 
-This trains for 2000 episodes and saves td_weights.npz. Increase
+This trains for 10000 episodes and saves td_weights.npz. Increase
 n_episodes in td_agent.py for a stronger agent — a few tens of
 thousands of episodes gets noticeably better play.
 
