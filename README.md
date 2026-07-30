@@ -32,6 +32,9 @@ thousands of episodes gets noticeably better play.
 
 ## Play
 
-python3 play.py             # play yourself (WASD or arrow keys)
-python3 play.py --ai        # watch the trained agent play
-python3 play.py --ai --fast # AI plays with no delay between moves
+### play yourself (WASD or arrow keys)
+python3 play.py
+### watch the trained agent play
+python3 play.py --ai
+### AI plays with no delay between moves
+python3 play.py --ai --fast 
